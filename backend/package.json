@@ -1,0 +1,25 @@
+{
+  "name": "dsa-pair-room-backend",
+  "version": "1.0.0",
+  "description": "WebRTC signaling server for DSA Pair Programming Room",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "webrtc",
+    "socket.io",
+    "signaling"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.5",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
